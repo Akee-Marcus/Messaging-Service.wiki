@@ -16,5 +16,5 @@
 <ul>dotnet build</ul>
 
 3. ### Run the Application
-<ul>dotnet run</ul>
-> You should see output like: (Now listening on: http://localhost:5210 Application started. Press Ctrl+C to shut down.)
+* dotnet run
+* You should see output like: (Now listening on: http://localhost:5210 Application started. Press Ctrl+C to shut down.)
