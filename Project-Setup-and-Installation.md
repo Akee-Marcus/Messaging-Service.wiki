@@ -10,11 +10,11 @@
 
 1. ### Clone the Repository
 <ul>git clone https://github.com/Akee-Marcus/Messaging-Service.git
-<ul>cd Messaging-Service
+cd Messaging-Service</ul>
 
 2. ### Build the Application
-dotnet build
+<ul>dotnet build</ul>
 
 3. ### Run the Application
-dotnet run 
-You should see output like: (Now listening on: http://localhost:5210 Application started. Press Ctrl+C to shut down.)
+<ul>dotnet run 
+> You should see output like: (Now listening on: http://localhost:5210 Application started. Press Ctrl+C to shut down.)</ul>
