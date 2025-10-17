@@ -1,0 +1,1 @@
+This project is a C# messaging service that will allow users to send and receive messages in real time. The current version is a basic ASP.NET Core Web API template with plans to expand into a full chat system with authentication, persistent storage, and real-time communication.
