@@ -9,12 +9,12 @@
 ## Installation
 
 1. ### Clone the Repository
-<ul>git clone https://github.com/Akee-Marcus/Messaging-Service.git
+<ul>git clone https://github.com/Akee-Marcus/Messaging-Service.git<br>
 cd Messaging-Service</ul>
 
 2. ### Build the Application
 <ul>dotnet build</ul>
 
 3. ### Run the Application
-<ul>dotnet run 
+<ul>dotnet run<br> 
  You should see output like: (Now listening on: http://localhost:5210 Application started. Press Ctrl+C to shut down.)</ul>
