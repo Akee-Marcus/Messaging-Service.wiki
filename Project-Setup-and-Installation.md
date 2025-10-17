@@ -17,4 +17,4 @@ cd Messaging-Service</ul>
 
 3. ### Run the Application
 <ul>dotnet run 
-> You should see output like: (Now listening on: http://localhost:5210 Application started. Press Ctrl+C to shut down.)</ul>
+ You should see output like: (Now listening on: http://localhost:5210 Application started. Press Ctrl+C to shut down.)</ul>
