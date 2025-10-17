@@ -9,8 +9,8 @@
 ## Installation
 
 1. ### Clone the Repository
-git clone https://github.com/Akee-Marcus/Messaging-Service.git
-cd Messaging-Service
+<ul>git clone https://github.com/Akee-Marcus/Messaging-Service.git
+<ul>cd Messaging-Service
 
 2. ### Build the Application
 dotnet build
