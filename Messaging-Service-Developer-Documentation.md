@@ -1,17 +1,17 @@
 # Overview
 This project is a C# messaging service that will allow users to send and receive messages in real time. The current version is a basic ASP.NET Core Web API template with plans to expand into a full chat system with authentication, persistent storage, and real-time communication.
 
-Contributors:
-Akee Marcus- Project Manager
-Cherno Jalloh- Software Developer
-Tatiyana Bush- Technical Writer
-Dylan Charles- Quality Assurance
+Contributors: <br>
+Akee Marcus- Project Manager <br>
+Cherno Jalloh- Software Developer <br>
+Tatiyana Bush- Technical Writer <br>
+Dylan Charles- Quality Assurance <br>
 
-Languages:
-C# — 87.8%
-Dockerfile — 12.2%
+Languages: <br>
+C# — 87.8% <br>
+Dockerfile — 12.2% <br>
 
-Summary of Repo:
-4 commits
-8 issues
-1 pull request
+Summary of Repo: <br>
+4 commits <br>
+8 issues <br>
+1 pull request <br>
