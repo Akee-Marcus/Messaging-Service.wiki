@@ -14,6 +14,8 @@ It will tell you what things you need to already have downloaded (and the steps 
 
 ## Installation
 
+Each step will tell you what to type into your terminal to access the repository as well as the application. (Recommended terminal is your Visual Studio or VS Code terminal)
+
 1. ### Clone the Repository
 <ul>git clone https://github.com/Akee-Marcus/Messaging-Service.git</ul>
 <ul>cd Messaging-Service</ul>
