@@ -26,3 +26,10 @@ Each step will tell you what to type into your terminal to access the repository
 3. ### Run the Application
 <ul>dotnet run</ul>
 <ul>You should see output like: (Now listening on: http://localhost:5210 Application started. Press Ctrl+C to shut down.)</ul>
+
+4. ### Running with Docker
+<ul>docker build -t messaging-service .</ul>
+
+5. ### Create the Spin Up Services
+<ul>docker-compose up --build</ul>
+
