@@ -1,4 +1,4 @@
-## This page will show you how to access all the basic functions of the API: Viewing all current messages, creating a new message, retreiving a specific message, and deleting a message.
+This page will show you how to access all the basic functions of the API: Viewing all current messages, creating a new message, retreiving a specific message, and deleting a message.
 
 ## Viewing All Current Messages
 <ul>GET http://localhost:<port>/api/messages<ul>
